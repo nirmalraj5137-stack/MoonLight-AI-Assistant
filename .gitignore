@@ -1,0 +1,44 @@
+# Gradle files
+.gradle/
+build/
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Local configuration file
+local.properties
+
+# Android Studio files
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+*.jks
+*.keystore
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDEs
+out/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+
+# Cache
+.gradle/
+cache/
